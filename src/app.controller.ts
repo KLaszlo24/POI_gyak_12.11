@@ -12,4 +12,7 @@ export class AppController {
       title: 'My First NestJS App'
     }
   }
+
+  @Post('/pois/:id/favorite')
+  
 }
